@@ -1,0 +1,48 @@
+name: Update Codeforces Progress
+
+on:
+  push:
+    branches: [main, master]
+    paths-ignore:
+      - "progress/**"
+  schedule:
+    - cron: "30 18 * * *" # Daily at 00:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: codeforces-progress-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Fetch Codeforces data
+        env:
+          CF_HANDLE: abhishekmishra028
+        run: python scripts/sync_codeforces.py
+
+      - name: Commit updated progress
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add progress/
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Codeforces progress"
+            git push
+          else
+            echo "No progress changes to commit."
+          fi

@@ -1,32 +1,44 @@
-# Competitive Programming
+# Codeforces Progress Automation
 
-My journey towards 1700+ Codeforces rating.
+This automation syncs public Codeforces profile, submission, and contest data into the `progress/` folder.
 
-## Goals
+## Files generated
 
-- [ ] Reach 1000 rating
-- [ ] Reach 1200 rating
-- [ ] Reach 1400 rating
-- [ ] Reach 1600 rating
-- [ ] Reach 1700+ rating
+- `progress/problems.csv` — problems found in the retrieved submission history, with rating, tags, verdicts, attempts, and dates.
+- `progress/contests.csv` — contest participation and rating changes.
+- `progress/dashboard.md` — rating summary, solved count, and tag breakdown.
 
-## Languages
+## Setup
 
-- C++20
+1. Copy `scripts/sync_codeforces.py` and `.github/workflows/update-progress.yml` into the root of your CP repository.
+2. Confirm the `CF_HANDLE` value in the workflow is `abhishekmishra028`.
+3. Push both files to the `main` branch (or `master`, if that is your default branch).
+4. On GitHub, open **Actions** and make sure Actions are enabled.
+5. Run **Update Codeforces Progress** once using **Run workflow**, or wait for the daily run.
 
-## Platforms
+The workflow also runs after pushes that do not only change files under `progress/`.
 
-- Codeforces
-- CSES
+## Run locally
 
-## Progress
+From the repository root:
 
-See [Progress Dashboard](progress/dashboard.md).
+```bash
+# Windows CMD
+set CF_HANDLE=abhishekmishra028
+python scripts/sync_codeforces.py
 
-## Repository Structure
+# PowerShell
+$env:CF_HANDLE = "abhishekmishra028"
+python scripts/sync_codeforces.py
+```
 
-- 01-codeforces: Solutions by rating
-- 02-topic-wise: Topic-based notes
-- 03-contests: Contest history
-- 04-notes: Learning notes
-- 05-revision: Revision records
+No third-party Python packages are required.
+
+## Notes
+
+- Uses the public Codeforces API; no password, API key, or account authorization is required.
+- A problem is counted as solved if at least one retrieved submission has verdict `OK`.
+- The script requests up to 100,000 recent submissions. If the account has more than that, older submissions may not be included.
+- Dates are UTC.
+- The script does not create or move C++ solution files; keep your source files in your chosen rating folders.
+- Generated progress files are committed automatically by GitHub Actions.
