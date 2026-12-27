@@ -43,8 +43,8 @@ Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/ab
 
 ## Files
 
-- [All problem submissions](problems.csv)
-- [Contest rating history](contests.csv)
+- [All problem submissions](/progress/problems.csv)
+- [Contest rating history](/progress/contests.csv)
 
 ## Notes
 
