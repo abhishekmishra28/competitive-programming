@@ -1,26 +1,43 @@
-# CP Progress Dashboard
+# Codeforces Progress
 
-## Overall
+Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/abhishekmishra028)**.
 
-- Current Rating: Unrated
-- Target Rating: 1700+
-- Total Problems: 0
-- Independently Solved: 0
-- Upsolved: 0
-- Contests Participated: 0
+> Last synced: 2026-12-27 18:08 UTC
 
-## Rating-wise Progress
+## Overview
 
-| Rating | Target | Solved |
-|--------|--------|--------|
-| 800    | 40     | 0 |
-| 900    | 40     | 0 |
-| 1000   | 40     | 0 |
-| 1100   | 40     | 0 |
-| 1200   | 40     | 0 |
-| 1300   | 30     | 0 |
-| 1400   | 30     | 0 |
-| 1500   | 25     | 0 |
-| 1600   | 20     | 0 |
-| 1700   | 15     | 0 |
-| 1800   | 10     | 0 |
+| Metric | Value |
+|---|---:|
+| Current rating | 390 (newbie) |
+| Highest rating | 390 (newbie) |
+| Unique solved problems | 2 |
+| Submissions retrieved | 2 |
+| Contests | 1 |
+
+## Solved problems by rating
+
+| Rating | Solved |
+|---:|---:|
+| 800–899 | 2 |
+
+## Solved problems by tag
+
+| Tag | Solved |
+|---|---:|
+| greedy | 1 |
+| constructive algorithms | 1 |
+| dp | 1 |
+| number theory | 1 |
+
+## Files
+
+- [All problem submissions](problems.csv)
+- [Contest rating history](contests.csv)
+
+## Notes
+
+- Data comes from the public Codeforces API.
+- A problem is counted as solved if at least one retrieved submission has verdict `OK`.
+- The API request retrieves up to 100,000 recent submissions; very old submissions may be outside that window if the account exceeds this limit.
+- Dates are shown in UTC.
+- This tracker does not record whether a solution was independent or editorial-assisted.
