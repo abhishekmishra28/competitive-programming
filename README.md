@@ -2,6 +2,18 @@
 
 This automation syncs public Codeforces profile, submission, and contest data into the `progress/` folder.
 
+
+# Competitive Programming Journey
+
+My journey towards becoming a 1700+ rated Codeforces programmer.
+
+<!-- CODEFORCES:START -->
+
+Dashboard will automatically appear here.
+
+<!-- CODEFORCES:END -->
+
+
 ## Files generated
 
 - `progress/problems.csv` — problems found in the retrieved submission history, with rating, tags, verdicts, attempts, and dates.

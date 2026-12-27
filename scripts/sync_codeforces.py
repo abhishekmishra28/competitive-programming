@@ -52,6 +52,43 @@ def write_csv(path, fieldnames, rows):
         writer.writerows(rows)
 
 
+def update_readme_dashboard():
+    root = Path(__file__).resolve().parent.parent
+    dashboard_path = root / "progress" / "dashboard.md"
+    readme_path = root / "README.md"
+
+    start_marker = "<!-- CODEFORCES:START -->"
+    end_marker = "<!-- CODEFORCES:END -->"
+
+    if not dashboard_path.exists():
+        raise FileNotFoundError("progress/dashboard.md not found")
+
+    if not readme_path.exists():
+        raise FileNotFoundError("README.md not found")
+
+    readme = readme_path.read_text(encoding="utf-8")
+    dashboard = dashboard_path.read_text(encoding="utf-8").strip()
+
+    if start_marker not in readme or end_marker not in readme:
+        raise ValueError("Codeforces dashboard markers missing in README.md")
+
+    before, remaining = readme.split(start_marker, 1)
+    _, after = remaining.split(end_marker, 1)
+
+    updated_readme = (
+        before
+        + start_marker
+        + "\n\n"
+        + dashboard
+        + "\n\n"
+        + end_marker
+        + after
+    )
+
+    readme_path.write_text(updated_readme, encoding="utf-8")
+
+    print("README.md updated with Codeforces dashboard!")
+
 def sync():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -220,6 +257,7 @@ def sync():
     ]
 
     (OUTPUT_DIR / "dashboard.md").write_text("\n".join(lines), encoding="utf-8")
+    update_readme_dashboard()
     print(
         f"Synced {HANDLE}: {solved_count} solved problems, "
         f"{total_submissions} submissions, {len(contest_rows)} contests."
