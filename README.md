@@ -13,7 +13,7 @@ My journey towards becoming a 1700+ rated Codeforces programmer.
 
 Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/abhishekmishra028)**.
 
-> Last synced: 2026-12-27 19:01 UTC
+> Last synced: 2026-12-27 19:02 UTC
 
 ## Overview
 
@@ -43,8 +43,8 @@ Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/ab
 
 ## Files
 
-- [All problem submissions](/progress/problems.csv)
-- [Contest rating history](/progress/contests.csv)
+- [All problem submissions](problems.csv)
+- [Contest rating history](contests.csv)
 
 ## Notes
 
