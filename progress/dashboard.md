@@ -2,7 +2,7 @@
 
 Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/abhishekmishra028)**.
 
-> Last synced: 2026-12-27 22:32 UTC
+> Last synced: 2026-12-28 07:59 UTC
 
 ## Overview
 
@@ -10,21 +10,22 @@ Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/ab
 |---|---:|
 | Current rating | 390 (newbie) |
 | Highest rating | 390 (newbie) |
-| Unique solved problems | 4 |
-| Submissions retrieved | 5 |
+| Unique solved problems | 5 |
+| Submissions retrieved | 6 |
 | Contests | 1 |
 
 ## Solved problems by rating
 
 | Rating | Solved |
 |---:|---:|
-| 800–899 | 4 |
+| 800–899 | 5 |
 
 ## Solved problems by tag
 
 | Tag | Solved |
 |---|---:|
-| implementation | 2 |
+| implementation | 3 |
+| strings | 1 |
 | greedy | 1 |
 | constructive algorithms | 1 |
 | dp | 1 |
