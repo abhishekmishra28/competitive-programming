@@ -13,7 +13,7 @@ My journey towards becoming a 1700+ rated Codeforces programmer.
 
 Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/abhishekmishra028)**.
 
-> Last synced: 2026-12-28 07:59 UTC
+> Last synced: 2026-12-28 08:09 UTC
 
 ## Overview
 
@@ -21,21 +21,21 @@ Automatically synced for **[abhishekmishra028](https://codeforces.com/profile/ab
 |---|---:|
 | Current rating | 390 (newbie) |
 | Highest rating | 390 (newbie) |
-| Unique solved problems | 5 |
-| Submissions retrieved | 6 |
+| Unique solved problems | 6 |
+| Submissions retrieved | 7 |
 | Contests | 1 |
 
 ## Solved problems by rating
 
 | Rating | Solved |
 |---:|---:|
-| 800–899 | 5 |
+| 800–899 | 6 |
 
 ## Solved problems by tag
 
 | Tag | Solved |
 |---|---:|
-| implementation | 3 |
+| implementation | 4 |
 | strings | 1 |
 | greedy | 1 |
 | constructive algorithms | 1 |
