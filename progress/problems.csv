@@ -1,4 +1,5 @@
 problem_id,name,rating,tags,status,submissions,accepted_submissions,first_submission_utc,first_accepted_utc,last_submission_utc,latest_verdict,url
+110A,Nearly Lucky Number,800,implementation,Solved,1,1,2026-12-31,2026-12-31,2026-12-31,OK,https://codeforces.com/problemset/problem/110/A
 116A,Tram,800,implementation,Solved,1,1,2026-12-29,2026-12-29,2026-12-29,OK,https://codeforces.com/problemset/problem/116/A
 136A,Presents,800,implementation,Solved,1,1,2026-12-29,2026-12-29,2026-12-29,OK,https://codeforces.com/problemset/problem/136/A
 1399B,Gifts Fixing,800,greedy,Solved,1,1,2026-10-19,2026-10-19,2026-10-19,OK,https://codeforces.com/problemset/problem/1399/B
