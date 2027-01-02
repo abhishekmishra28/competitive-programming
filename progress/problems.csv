@@ -5,6 +5,7 @@ problem_id,name,rating,tags,status,submissions,accepted_submissions,first_submis
 1399B,Gifts Fixing,800,greedy,Solved,1,1,2026-10-19,2026-10-19,2026-10-19,OK,https://codeforces.com/problemset/problem/1399/B
 2247A,Zero Sum,800,constructive algorithms; dp; number theory,Solved,1,1,2026-07-18,2026-07-18,2026-07-18,OK,https://codeforces.com/problemset/problem/2247/A
 266A,Stones on the Table,800,implementation,Solved,1,1,2026-12-28,2026-12-28,2026-12-28,OK,https://codeforces.com/problemset/problem/266/A
+443A,Anton and Letters,800,constructive algorithms; implementation,Not solved,1,0,2027-01-02,,2027-01-02,In queue,https://codeforces.com/problemset/problem/443/A
 469A,I Wanna Be the Guy,800,greedy; implementation,Solved,1,1,2027-01-01,2027-01-01,2027-01-01,OK,https://codeforces.com/problemset/problem/469/A
 677A,Vanya and Fence,800,implementation,Solved,2,1,2026-12-27,2026-12-27,2026-12-27,OK,https://codeforces.com/problemset/problem/677/A
 734A,Anton and Danik,800,implementation; strings,Solved,1,1,2026-12-28,2026-12-28,2026-12-28,OK,https://codeforces.com/problemset/problem/734/A
